@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- Fonte do banner do README. Para regerar: abra com Chrome headless em 1600x640 e tire o print (ver README > Imagens). -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1600px; height: 640px; overflow: hidden; font-family: Nunito, sans-serif; color: #fff;
+    background: linear-gradient(112deg, #e4206b 0%, #f23a82 38%, #ff6fa6 70%, #ffb3cf 100%); position: relative; }
+  .s { position: absolute; border-radius: 32%; transform: rotate(-30deg); background: #ffffff22; }
+  .s1 { width: 420px; height: 420px; left: 470px; top: -300px; }
+  .s2 { width: 520px; height: 520px; left: -260px; bottom: -330px; background: #ffffff1a; }
+  .s3 { width: 760px; height: 760px; right: -330px; top: 120px; background: #ffffff2e; }
+  .txt { position: absolute; left: 90px; top: 92px; width: 700px; }
+  .brand { display: flex; align-items: center; gap: 18px; font-size: 24px; font-weight: 700; }
+  .brand b { font-size: 50px; font-weight: 900; letter-spacing: -.045em; }
+  .brand i { width: 2px; height: 38px; background: #ffffffb3; }
+  h1 { font-size: 70px; font-weight: 900; line-height: 1.02; letter-spacing: -.035em; margin: 40px 0 22px; text-shadow: 0 2px 14px #b0124f2e; }
+  h1 em { font-style: normal; color: #1c1726; text-shadow: none; }
+  p { font-size: 24px; font-weight: 600; line-height: 1.4; max-width: 600px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+  .chips span { background: #ffffffe6; color: #1c1726; border-radius: 999px; padding: 9px 18px; font-size: 17px; font-weight: 800; box-shadow: 0 6px 16px #a8104a26; }
+  .shot { position: absolute; right: -40px; top: 70px; width: 820px; border-radius: 22px; transform: rotate(-4deg);
+    box-shadow: 0 40px 80px #7a0a3a55, 0 6px 18px #7a0a3a33; border: 8px solid #fff; }
+  .phone { position: absolute; right: 640px; top: 300px; width: 190px; border-radius: 26px; transform: rotate(5deg);
+    border: 7px solid #1c1726; box-shadow: 0 30px 60px #7a0a3a66; }
+</style>
+</head>
+<body>
+  <i class="s s1"></i><i class="s s2"></i><i class="s s3"></i>
+  <img class="shot" src="../img/dashboard.png" alt="" />
+  <img class="phone" src="../img/mobile-login.png" alt="" />
+  <div class="txt">
+    <div class="brand"><b>méliuz</b><i></i>Orçamento</div>
+    <h1>Orçamento por área, <em>num lugar só.</em></h1>
+    <p>Sistema web que substituiu a planilha de orçamento: cada área monta e acompanha o seu, com realizado x orçado mês a mês.</p>
+    <div class="chips"><span>React</span><span>Supabase</span><span>PostgreSQL + RLS</span><span>Cloudflare Pages</span></div>
+  </div>
+</body>
+</html>
